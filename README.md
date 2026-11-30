@@ -12,5 +12,5 @@ Vol-scaled true-anchor washout sniper for the 24h BTC race: it waits for a real 
 
 ## Grade (local)
 
-- Net PnL: (diisi setelah grade)
-- Trades: (diisi setelah grade)
+- Net PnL: +$7.964554 (grade-local rev1, driver process)
+- Trades: 4, win rate 100%, max DD 0.53%, 0 rejected, fee $0.449677
